@@ -15,7 +15,7 @@ I build practical machine learning & reinforcement learning systems, distributed
 | Project | Focus | Highlights | Stack |
 | :--- | :--- | :--- | :--- |
 | **[`rl-continuous-control-sim2real`](https://github.com/ronMoisei/rl-continuous-control-sim2real)** | Reinforcement Learning & Sim2Real | From-scratch PyTorch REINFORCE, GAE Actor-Critic (**~7.8×** return gain), and Clipped PPO on MuJoCo `Hopper-v4`; Sim2Real UDR & per-boundary ADR on `PandaPush-v3` (**97.3%–100%** target transfer, **97.8%** OOD at `15 kg`) | `PyTorch`, `Gymnasium`, `MuJoCo`, `SB3`, `PyBullet`, `Docker` |
-| **[`PortfolioOptimizer`](https://github.com/ronMoisei/PortfolioOptimizer)** | Quantitative Finance & Graph Modeling | Graph-based stock portfolio optimizer with risk estimation, asset selection, MySQL persistence, and interactive UI | `Python`, `NetworkX`, `Pandas`, `NumPy`, `Flet`, `MySQL` |
+| **[`PortfolioOptimizer`](https://github.com/ronMoisei/PortfolioOptimizer)** | Quantitative Finance & ML | Walk-forward **Ridge/HistGBM** return forecasting, **Ledoit-Wolf** shrinkage, **HRP**, **SLSQP MV**, and **RandomForest** credit-rating ML (`0.817` ROC-AUC) on S&P 500 | `Python`, `scikit-learn`, `SciPy`, `NetworkX`, `Pandas` |
 | **[`Big-Data-Course`](https://github.com/ronMoisei/Big-Data-Course)** | Distributed Data Processing | MapReduce multi-job patterns, combiners, and PySpark data pipelines | `Java`, `Hadoop`, `PySpark`, `Python` |
 
 ---
